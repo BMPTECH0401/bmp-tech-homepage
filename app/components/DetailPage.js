@@ -48,7 +48,7 @@ function GeneralDetailPage({ item }) {
 
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
               {(item.features || []).map((feature, index) => (
-                <div key={feature} className="rounded-xl bg-[#fbf3ef] p-5">
+                <div key={`feature-${index}`} className="rounded-xl bg-[#fbf3ef] p-5">
                   <span className="text-sm font-bold text-[#d88986]">
                     {String(index + 1).padStart(2, "0")}
                   </span>
@@ -70,7 +70,7 @@ function GeneralDetailPage({ item }) {
             <div className="mt-8 overflow-hidden rounded-xl border border-[#eadbd7]">
               {(item.specs || []).map(([label, value], index) => (
                 <div
-                  key={label}
+                  key={`spec-${index}`}
                   className={`grid grid-cols-[120px_1fr] gap-4 px-5 py-4 ${
                     index !== (item.specs || []).length - 1
                       ? "border-b border-[#eadbd7]"
@@ -97,17 +97,50 @@ function GeneralDetailPage({ item }) {
           </h2>
 
           <div className="mt-8 grid gap-5 md:grid-cols-3">
-            {(item.applications || []).map((application) => (
-              <div key={application} className="bg-white p-6 text-lg font-bold shadow-sm">
-                {application}
-              </div>
-            ))}
+            {(item.applications || []).map((application, index) => (
+  	   <div key={`application-${index}`} className="bg-white p-6 text-lg font-bold shadow-sm">
+    	   {application}
+  	   </div>
+	   ))}
+          
           </div>
         </div>
       </section>
+
+      {/* BOARD 04 전용 동영상 */}
+      {item.num === "BOARD 04" && (
+        <section className="bg-white py-16 md:py-20">
+          <div className="mx-auto max-w-[1400px] px-5 md:px-8 lg:px-12">
+
+            <p className="text-xs font-extrabold uppercase tracking-[0.25em] text-[#d88986]">
+              TEST VIDEO
+            </p>
+
+            <h2 className="mt-3 text-3xl font-extrabold text-[#3f3432]">
+              동작 테스트 영상
+            </h2>
+
+            <div className="mx-auto mt-10 max-w-[900px] overflow-hidden rounded-xl bg-black shadow-lg">
+              <video
+                src="/board04-video.mp4"
+                controls
+                playsInline
+                preload="metadata"
+                className="aspect-video w-full object-contain"
+
+              >
+                브라우저에서 동영상 재생을 지원하지 않습니다.
+              </video>
+            </div>
+
+          </div>
+        </section>
+      )}
+
     </>
   );
 }
+
 
 function InfoRows({ rows }) {
   return (

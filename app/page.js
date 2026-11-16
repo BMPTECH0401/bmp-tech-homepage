@@ -82,7 +82,7 @@ const pcbBoards = [
 },
   {
   num: "BOARD 04",
-  title: "Not yet",
+  title: "Epson",
   sub: "-",
   image: "/board04.png",
   link: "/boards/board04",
@@ -188,7 +188,27 @@ export default function CompanyHomepage() {
             <span className="text-sm font-bold md:text-base">BMP TECH</span>
           </a>
           <nav className="hidden h-24 items-center gap-10 text-base font-bold lg:flex">
-            <div className="group relative flex h-24 items-center"><a href="#about" className="hover:text-[#d88986]">회사소개</a><div className="absolute left-0 top-full hidden min-w-[180px] rounded-md bg-white shadow-xl group-hover:block"><a href="#about" className="block px-5 py-3 text-sm hover:bg-[#fbf3ef]">회사개요</a><a href="#rnd" className="block px-5 py-3 text-sm hover:bg-[#fbf3ef]">R&D 역량</a></div></div>
+            <div className="group relative flex h-24 items-center">
+  <a href="/about" className="hover:text-[#d88986]">
+    회사소개
+  </a>
+
+  <div className="absolute left-0 top-full hidden min-w-[180px] rounded-md bg-white shadow-xl group-hover:block">
+    <a
+      href="/about"
+      className="block px-5 py-3 text-sm hover:bg-[#fbf3ef]"
+    >
+      회사개요
+    </a>
+
+    <a
+      href="#rnd"
+      className="block px-5 py-3 text-sm hover:bg-[#fbf3ef]"
+    >
+      R&D 역량
+    </a>
+  </div>
+</div>
             <div className="group relative flex h-24 items-center"><a href="#products" className="hover:text-[#d88986]">제품소개</a><div className="absolute left-0 top-full hidden min-w-[210px] rounded-md bg-white shadow-xl group-hover:block"><a href="#commercial-products" className="block px-5 py-3 text-sm hover:bg-[#fbf3ef]">상용 제품</a><a href="#pcb-solutions" className="block px-5 py-3 text-sm hover:bg-[#fbf3ef]">제작 보드</a></div></div>
             <a href="#contact" className="hover:text-[#d88986]">고객지원</a>
             <a href="#rnd" className="hover:text-[#d88986]">R&D</a>
@@ -202,7 +222,7 @@ export default function CompanyHomepage() {
         <img src="/beauty-hero.png" alt="Beauty Tech Main Visual" className="absolute inset-0 h-full w-full object-cover object-[70%_center] md:object-center" />
         <div className="absolute inset-0 bg-[#fff0e9]/70 md:bg-[linear-gradient(90deg,rgba(255,242,238,0.75)_0%,rgba(255,232,227,0.45)_45%,rgba(255,255,255,0.05)_100%)]" />
         <div className="relative z-10 mx-auto flex min-h-[calc(100vh-80px)] max-w-[1500px] items-center px-6 py-12 md:px-8 lg:min-h-[calc(100vh-96px)] lg:px-12">
-          <div className="max-w-3xl"><h1 className="font-[var(--font-poppins)] text-5xl font-extrabold leading-tight tracking-tight text-[#9b6a65] md:text-6xl lg:text-7xl xl:text-8xl">Make Beauty,<br />Make Pretty</h1><p className="mt-6 text-xl font-bold text-[#9b6a65] md:text-2xl">고주파 RF PCB 제작 및 개발 전문 기업</p><p className="mt-6 max-w-2xl text-base font-medium leading-8 text-[#6d5b57] md:text-lg md:leading-9">RF PCB 설계, RF 회로 개발, 제품화 지원까지 제품의 성능과 완성도를 높이는 엔지니어링 서비스를 제공합니다.</p><div className="mt-8 flex flex-col gap-3 sm:flex-row"><a href="#about" className="border border-[#d88986] px-6 py-3 text-center text-sm font-bold text-[#d88986] hover:bg-[#d88986] hover:text-white">ABOUT BMP TECH →</a><a href="#products" className="bg-[#d88986] px-6 py-3 text-center text-sm font-bold text-white hover:bg-[#c87976]">PRODUCT VIEW</a></div></div>
+          <div className="max-w-3xl"><h1 className="font-[var(--font-poppins)] text-5xl font-extrabold leading-tight tracking-tight text-[#9b6a65] md:text-6xl lg:text-7xl xl:text-8xl">Make Beauty,<br />Make Pretty</h1><p className="mt-6 text-xl font-bold text-[#9b6a65] md:text-2xl">고주파 RF PCB 제작 및 개발 전문 기업</p><p className="mt-6 max-w-2xl text-base font-medium leading-8 text-[#6d5b57] md:text-lg md:leading-9">RF PCB 설계, RF 회로 개발, 제품화 지원까지 제품의 성능과 완성도를 높이는 엔지니어링 서비스를 제공합니다.</p><div className="mt-8 flex flex-col gap-3 sm:flex-row"><a href="\about" className="border border-[#d88986] px-6 py-3 text-center text-sm font-bold text-[#d88986] hover:bg-[#d88986] hover:text-white">ABOUT BMP TECH →</a><a href="#products" className="bg-[#d88986] px-6 py-3 text-center text-sm font-bold text-white hover:bg-[#c87976]">PRODUCT VIEW</a></div></div>
         </div>
       </section>
 
@@ -223,8 +243,6 @@ export default function CompanyHomepage() {
       </section>
 
       <section id="rnd" className="bg-[#fbf3ef] py-20 md:py-28"><div className="mx-auto grid max-w-[1500px] gap-12 px-5 md:grid-cols-2 md:px-8 lg:px-12"><div><p className="text-sm font-bold uppercase tracking-[0.22em] text-[#d88986]">R&D Capability</p><h2 className="mt-5 text-4xl font-bold leading-tight md:text-5xl">RF 회로와 PCB 구조를<br />함께 고려하는 개발</h2></div><div className="grid gap-5">{strengths.map((s, i) => <div key={s} className="border-l-4 border-[#d88986] bg-white p-6"><div className="text-sm font-bold text-[#d88986]">0{i + 1}</div><div className="mt-2 text-xl font-bold">{s}</div></div>)}</div></div></section>
-
-      <section id="about" className="bg-white py-20 md:py-28"><div className="mx-auto max-w-[1500px] px-5 md:px-8 lg:px-12"><h2 className="text-4xl font-bold md:text-5xl">About BMP TECH</h2><p className="mt-8 max-w-6xl text-lg leading-9 text-[#6d5b57]">비엠피테크는 고주파 RF PCB 제작 및 개발을 중심으로 의료·뷰티 디바이스와 전자 제품 개발을 지원하는 기술 기업입니다.</p></div></section>
 
       <section id="contact" className="bg-[#FFF0E4] py-20 md:py-28"><div className="mx-auto grid max-w-[1500px] gap-12 px-5 md:px-8 lg:grid-cols-2 lg:px-12"><div><h2 className="text-4xl font-bold text-[#5B4A47] md:text-5xl">프로젝트 문의 및<br />기술 상담</h2><div className="mt-8 space-y-3 text-[#5B4A47]"><div>이메일 : bmp@bmpretty.com</div><div>전화 : 070-4027-3667</div><div>주소 : 대전광역시 대덕구 신일동로17번길 5 807호</div></div></div><form onSubmit={handleSubmit} className="bg-white p-6 shadow-xl md:p-8"><div className="flex items-center border-b border-gray-300 py-4"><FaUser className="mr-4 text-xl text-[#5B4A47]" /><input name="name" required className="w-full outline-none" placeholder="이름을 입력해주세요." /></div><div className="flex items-center border-b border-gray-300 py-4"><FaPhoneAlt className="mr-4 text-xl text-[#5B4A47]" /><input name="phone" className="w-full outline-none" placeholder="연락처를 입력해주세요." /></div><div className="flex items-center border-b border-gray-300 py-4"><FaEnvelope className="mr-4 text-xl text-[#5B4A47]" /><input name="email" required className="w-full outline-none" placeholder="이메일 주소를 입력해주세요." /></div><div className="mt-6 flex rounded-2xl border border-gray-300 p-5"><FaRegEdit className="mr-4 mt-1 text-2xl text-[#5B4A47]" /><textarea name="message" required rows={7} className="w-full resize-none outline-none" placeholder="문의 내용을 입력해주세요." /></div><button type="submit" className="mt-6 w-full bg-[#d88986] py-4 font-semibold text-white hover:bg-[#c87976]">SEND MESSAGE</button></form></div></section>
 

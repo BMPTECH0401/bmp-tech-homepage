@@ -477,7 +477,7 @@ export const pcbBoards = {
     board04: {
     type: "PCB Solution",
     num: "BOARD 04",
-    title: "Not yet",
+    title: "Epson",
     sub: "Not yet",
     image: "/board04.png",
     overview: "Not yet",
