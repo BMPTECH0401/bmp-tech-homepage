@@ -80,7 +80,7 @@ export const commercialProducts = {
 
 export const pcbBoards = {
   board01: {
-    type: "PCB Solution",
+    type: "Embedded Boards & Platforms",
     num: "BOARD 01",
     title: "Cooling Mono RF Board",
     sub: "6.78 MHz High-Precision RF Control Platform",
@@ -165,7 +165,7 @@ export const pcbBoards = {
   },
 
   board02: {
-    type: "PCB Solution",
+    type: "Embedded Boards & Platforms",
     num: "BOARD 02",
     title: "Dynamic Bipolar RF Board",
     sub: "Quad-Channel Bipolar RF Generator Platform",
@@ -302,7 +302,7 @@ export const pcbBoards = {
   },
 
   board03: {
-    type: "PCB Solution",
+    type: "Embedded Boards & Platforms",
     num: "BOARD 03",
     title: "HKC Board",
     sub: "Multi-Frequency Mono / Bipolar RF Platform",
@@ -474,34 +474,35 @@ export const pcbBoards = {
     ]
   },
 
-    board04: {
-    type: "PCB Solution",
+  board04: {
+    type: "Embedded Boards & Platforms",
     num: "BOARD 04",
-    title: "Epson",
-    sub: "Not yet",
+    title: "nRF5340 BLE & Multi-Sensor Platform",
+    sub: "Compact BLE Communication, 4-Wavelength Hemoglobin Sensing, Temperature & Motion Detection",
     image: "/board04.png",
-    overview: "Not yet",
+    overview:
+      "소형 디바이스 환경에서 무선 통신과 다중 생체·환경 센싱을 안정적으로 동작시키기 위해 설계한 nRF5340 기반 임베디드 플랫폼입니다. 한정된 공간 내 고밀도 회로·PCB 설계부터 센서 제어, 실시간 신호 처리, BLE 무선 연동 및 LCD 상태 표시 펌웨어까지 B2B 맞춤형 개발 역량을 보여주기 위한 레퍼런스입니다.",
     features: [
-      "-",
-      "-",
-      "-",
-      "-"
+      "소형 통합 하드웨어 및 전력·노이즈 설계: BLE 무선부와 광학 센싱, 온도·움직임 감지 기능을 집적하고 전원 안정성과 노이즈 특성을 고려한 회로·PCB 설계",
+      "다중 센서 동시 취득 및 상태 판별: 4파장 광학 신호, 온도 및 움직임 감지 데이터를 활용한 측정 상태 및 신호 안정성 대응 구조 구현",
+      "BLE 무선 통신 및 실시간 제어 펌웨어: nRF5340 기반 BLE 연결·데이터 송수신과 센서 취득·LCD 표시 제어",
+      "회로 설계부터 펌웨어·동작 검증까지 원스톱 외주 지원: 고객 요구 사양에 맞춘 하드웨어 설계, 펌웨어 개발, 시제품 검증 및 양산 연계 기술 지원"
     ],
     specs: [
-      ["-", "-"],
-      ["-", "-"],
-      ["-", "-"],
-      ["-", "-"]
+      ["메인 프로세서 / 무선", "nRF5340 기반 BLE 통신 및 시스템 제어", "nRF5340 외 IC 파트넘버는 비공개"],
+      ["센싱 구성", "4파장 광학 측정 + 온도 감지 + 움직임 감지", "신호 품질 및 상태 판별 펌웨어 연동"],
+      ["디스플레이 / 출력", "임베디드 LCD 상태·측정 결과 표시 및 BLE 송신", "현장 시연·검증용 UI 구성 가능"],
+      ["외주 제공 범위", "회로 설계 · PCB · 펌웨어 · 시제품 동작 검증", "B2B 맞춤형 개발 문의 대응"]
     ],
     applications: [
-      "-",
-      "-",
-      "-"
+      "소형 무선 센싱 디바이스",
+      "다중 센서 통합 임베디드 시스템",
+      "B2B 맞춤형 회로·펌웨어 개발"
     ]
   },
 
   board05: {
-    type: "PCB Solution",
+    type: "Embedded Boards & Platforms",
     num: "BOARD 05",
     title: "Not yet",
     sub: "Not yet",
@@ -527,7 +528,7 @@ export const pcbBoards = {
   },
 
   board06: {
-    type: "PCB Solution",
+    type: "Embedded Boards & Platforms",
     num: "BOARD 06",
     title: "Not yet",
     sub: "Not yet",

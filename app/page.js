@@ -82,13 +82,13 @@ const pcbBoards = [
 },
   {
   num: "BOARD 04",
-  title: "Epson",
-  sub: "-",
+  title: "nRF5340 BLE & Multi-Sensor Platform",
+  sub: "Compact BLE Communication, 4-Wavelength Hemoglobin Sensing, Temperature & Motion Detection ",
   image: "/board04.png",
   link: "/boards/board04",
-  description: "-",
-  features: ["-"],
-  specs: ["-"]
+  description: "nRF5340 기반 소형 폼팩터에 BLE 통신과 4파장 헤모글로빈 측정, 온도·움직임 감지를 통합한 B2B 회로 설계·펌웨어 개발 사례입니다.",
+  features: ["소형 통합 하드웨어 및 전원·노이즈 설계", "4파장 광학 센싱 및 온도·움직임 감지", "BLE 무선 통신 및 실시간 제어 펌웨어", "LCD 측정 상태 및 결과 표시"],
+  specs: ["nRF5340", "BLE Communication", "4-Wavelength Optical Sensing", "Temperature & Motion Detection", "LCD Display"]
 },
 
 {
@@ -209,13 +209,13 @@ export default function CompanyHomepage() {
     </a>
   </div>
 </div>
-            <div className="group relative flex h-24 items-center"><a href="#products" className="hover:text-[#d88986]">제품소개</a><div className="absolute left-0 top-full hidden min-w-[210px] rounded-md bg-white shadow-xl group-hover:block"><a href="#commercial-products" className="block px-5 py-3 text-sm hover:bg-[#fbf3ef]">상용 제품</a><a href="#pcb-solutions" className="block px-5 py-3 text-sm hover:bg-[#fbf3ef]">제작 보드</a></div></div>
+            <div className="group relative flex h-24 items-center"><a href="#products" className="hover:text-[#d88986]">제품소개</a><div className="absolute left-0 top-full hidden min-w-[210px] rounded-md bg-white shadow-xl group-hover:block"><a href="#commercial-products" className="block px-5 py-3 text-sm hover:bg-[#fbf3ef]">상용 제품</a><a href="#pcb-solutions" className="block px-5 py-3 text-sm hover:bg-[#fbf3ef]">개발 보드 · 플랫폼</a></div></div>
             <a href="#contact" className="hover:text-[#d88986]">고객지원</a>
             <a href="#rnd" className="hover:text-[#d88986]">R&D</a>
           </nav>
           <button onClick={() => setMobileOpen(!mobileOpen)} className="rounded-md border border-[#d88986]/50 px-4 py-2 text-sm font-bold text-[#d88986] lg:hidden">MENU</button>
         </div>
-        {mobileOpen && <div className="bg-white px-5 py-5 shadow-xl lg:hidden">{[["HOME", "#home"], ["회사소개", "#about"], ["상용 제품", "#commercial-products"], ["제작 보드", "#pcb-solutions"], ["R&D", "#rnd"], ["고객지원", "#contact"]].map(([name, link]) => <a key={name} href={link} onClick={closeMobile} className="block py-3 text-sm font-bold">{name}</a>)}</div>}
+        {mobileOpen && <div className="bg-white px-5 py-5 shadow-xl lg:hidden">{[["HOME", "#home"], ["회사소개", "#about"], ["상용 제품", "#commercial-products"], ["개발 보드 · 플랫폼", "#pcb-solutions"], ["R&D", "#rnd"], ["고객지원", "#contact"]].map(([name, link]) => <a key={name} href={link} onClick={closeMobile} className="block py-3 text-sm font-bold">{name}</a>)}</div>}
       </header>
 
       <section id="home" className="relative min-h-screen overflow-hidden bg-[#fff0e9] pt-20 lg:pt-24">
@@ -228,7 +228,7 @@ export default function CompanyHomepage() {
 
       <section id="products" className="bg-white py-20 md:py-28">
         <div className="mx-auto max-w-[1500px] px-5 md:px-8 lg:px-12">
-          <div className="mb-16 text-center"><p className="text-lg font-bold text-[#d88986]">제품소개</p><h2 className="mt-3 text-4xl font-extrabold text-[#5b4a47] md:text-5xl">PRODUCT LINEUP</h2><p className="mx-auto mt-5 max-w-3xl leading-8 text-[#6d5b57]">비엠피테크의 상용 제품과 자체 설계·제작한 PCB 솔루션을 소개합니다.</p></div>
+          <div className="mb-16 text-center"><p className="text-lg font-bold text-[#d88986]">제품소개</p><h2 className="mt-3 text-4xl font-extrabold text-[#5b4a47] md:text-5xl">PRODUCT LINEUP</h2><p className="mx-auto mt-5 max-w-3xl leading-8 text-[#6d5b57]">비엠피테크의 상용 제품과 회로 설계·제어·펌웨어를 통합 개발한 임베디드 플랫폼을 소개합니다.</p></div>
 
           <div id="commercial-products" className="scroll-mt-28">
             <div className="mb-8"><p className="text-sm font-bold uppercase tracking-[0.22em] text-[#d88986]">Commercial Products</p><h3 className="mt-3 text-3xl font-extrabold md:text-4xl">상용 제품</h3><p className="mt-3 text-[#6d5b57]">비엠피테크에서 개발하여 공급하는 판매용 완제품입니다.</p></div>
@@ -236,7 +236,7 @@ export default function CompanyHomepage() {
           </div>
 
           <div id="pcb-solutions" className="mt-24 scroll-mt-28 border-t border-[#eadbd7] pt-20">
-            <div className="mb-8"><p className="text-sm font-bold uppercase tracking-[0.22em] text-[#d88986]">PCB Solutions</p><h3 className="mt-3 text-3xl font-extrabold md:text-4xl">제작 보드</h3><p className="mt-3 text-[#6d5b57]">RF 자체 설계·제작 PCB 보드입니다.</p></div>
+            <div className="mb-8"><p className="text-sm font-bold uppercase tracking-[0.22em] text-[#d88986]">Embedded Boards & Platforms</p><h3 className="mt-3 text-3xl font-extrabold md:text-4xl">개발 보드 · 플랫폼</h3><p className="mt-3 text-[#6d5b57]">회로 설계부터 제어·펌웨어 구현까지 통합 개발한 임베디드 보드 및 플랫폼입니다.</p></div>
             <div className="grid gap-7 md:grid-cols-2 lg:grid-cols-3">{pcbBoards.map((item) => <ProductCard key={item.num} item={item} />)}</div>
           </div>
         </div>

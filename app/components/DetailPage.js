@@ -37,7 +37,7 @@ function GeneralDetailPage({ item }) {
 
       <section className="py-16 md:py-24">
         <div className="mx-auto grid max-w-[1400px] gap-12 px-5 md:px-8 lg:grid-cols-2 lg:px-12">
-          <div>
+          <div className={item.num === "BOARD 04" ? "min-w-0 lg:col-span-2" : undefined}>
             <p className="text-xs font-extrabold uppercase tracking-[0.25em] text-[#d88986]">
               Key Features
             </p>
@@ -58,30 +58,66 @@ function GeneralDetailPage({ item }) {
             </div>
           </div>
 
-          <div>
+          <div className={item.num === "BOARD 04" ? "min-w-0 lg:col-span-2" : undefined}>
             <p className="text-xs font-extrabold uppercase tracking-[0.25em] text-[#d88986]">
-              Specifications
+              {item.num === "BOARD 04" ? "B2B Development Scope" : "Specifications"}
             </p>
 
             <h2 className="mt-3 text-3xl font-extrabold text-[#3f3432]">
-              기본 사양
+              {item.num === "BOARD 04" ? "B2B 개발 범위 요약 표" : "기본 사양"}
             </h2>
 
-            <div className="mt-8 overflow-hidden rounded-xl border border-[#eadbd7]">
-              {(item.specs || []).map(([label, value], index) => (
-                <div
-                  key={`spec-${index}`}
-                  className={`grid grid-cols-[120px_1fr] gap-4 px-5 py-4 ${
-                    index !== (item.specs || []).length - 1
-                      ? "border-b border-[#eadbd7]"
-                      : ""
-                  }`}
-                >
-                  <span className="font-bold text-[#d88986]">{label}</span>
-                  <span>{value}</span>
-                </div>
-              ))}
-            </div>
+            {item.num === "BOARD 04" ? (
+              <div className="mt-8 overflow-hidden rounded-xl border border-[#eadbd7]">
+                <table className="w-full table-fixed border-collapse text-left text-xs leading-6 text-[#5b4a47] sm:text-sm md:text-base">
+                  <colgroup>
+                    <col className="w-[28%] md:w-1/3" />
+                    <col className="w-[38%] md:w-1/3" />
+                    <col className="w-[34%] md:w-1/3" />
+                  </colgroup>
+                  <thead className="bg-[#fbf3ef] text-[#3f3432]">
+                    <tr>
+                      {["구분", "구성 내용", "비고"].map((heading, index) => (
+                        <th
+                          key={heading}
+                          scope="col"
+                          className={`break-words px-2 py-4 font-extrabold sm:px-5 ${index < 2 ? "border-r border-[#eadbd7]" : ""}`}
+                        >
+                          {heading}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {(item.specs || []).map(([label, value, note]) => (
+                      <tr key={label} className="border-t border-[#eadbd7] align-top">
+                        <th scope="row" className="break-words border-r border-[#eadbd7] px-2 py-4 font-bold text-[#5b4a47] sm:px-5 md:py-6">
+                          {label}
+                        </th>
+                        <td className="break-words border-r border-[#eadbd7] px-2 py-4 sm:px-5 md:py-6">{value}</td>
+                        <td className="break-words px-2 py-4 sm:px-5 md:py-6">{note}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ) : (
+              <div className="mt-8 overflow-hidden rounded-xl border border-[#eadbd7]">
+                {(item.specs || []).map(([label, value], index) => (
+                  <div
+                    key={`spec-${index}`}
+                    className={`grid grid-cols-[120px_1fr] gap-4 px-5 py-4 ${
+                      index !== (item.specs || []).length - 1
+                        ? "border-b border-[#eadbd7]"
+                        : ""
+                    }`}
+                  >
+                    <span className="font-bold text-[#d88986]">{label}</span>
+                    <span>{value}</span>
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
         </div>
       </section>
@@ -120,17 +156,42 @@ function GeneralDetailPage({ item }) {
               동작 테스트 영상
             </h2>
 
-            <div className="mx-auto mt-10 max-w-[900px] overflow-hidden rounded-xl bg-black shadow-lg">
-              <video
-                src="/board04-video.mp4"
-                controls
-                playsInline
-                preload="metadata"
-                className="aspect-video w-full object-contain"
-
-              >
-                브라우저에서 동영상 재생을 지원하지 않습니다.
-              </video>
+            <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+              {[
+                {
+                  src: "/board04ble.mp4",
+                  title: "BLE 무선 통신 동작 시연",
+                  description: "nRF5340 기반 BLE 연결 및 무선 데이터 송수신 동작 시연",
+                },
+                {
+                  src: "/board04measurement.mp4",
+                  title: "4파장 센싱 및 LCD 표시 동작 시연",
+                  description: "광학 센싱 반응과 측정 상태·결과가 제품 LCD에 표시되는 동작 시연",
+                },
+              ].map((video) => (
+                <article
+                  key={video.src}
+                  className="min-w-0 overflow-hidden rounded-xl border border-[#eadbd7] bg-white shadow-lg"
+                >
+                  <video
+                    src={video.src}
+                    controls
+                    playsInline
+                    preload="metadata"
+                    className="aspect-video w-full bg-black object-contain"
+                  >
+                    브라우저에서 동영상 재생을 지원하지 않습니다.
+                  </video>
+                  <div className="p-5">
+                    <h3 className="text-lg font-bold text-[#3f3432]">
+                      {video.title}
+                    </h3>
+                    <p className="mt-2 text-sm leading-7 text-[#746360]">
+                      {video.description}
+                    </p>
+                  </div>
+                </article>
+              ))}
             </div>
 
           </div>
