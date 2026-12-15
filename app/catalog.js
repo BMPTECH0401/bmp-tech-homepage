@@ -1,94 +1,54 @@
 export const commercialProducts = {
   product01: {
-    type: "Commercial Product",
+    type: "Full stack 플랫폼",
     num: "PRODUCT 01",
-    title: "Not yet",
-    sub: "Not yet",
+    title: "CMR DBR 복합 시스템 (가칭)",
     image: "/product01.png",
-    overview: "Not yet",
-    features: [
-      "-",
-      "-",
-      "-",
-      "-"
-    ],
-    specs: [
-      ["-", "-"],
-      ["-", "-"],
-      ["-", "-"],
-      ["-", "-"]
-    ],
-    applications: [
-      "-",
-      "-",
-      "-"
-    ]
+    overview: "제품 상세 정보는 고객지원으로 문의해 주세요.",
   },
-
   product02: {
-    type: "Commercial Product",
+    type: "Full stack 플랫폼",
     num: "PRODUCT 02",
-    title: "Not yet",
-    sub: "Not yet",
+    title: "Hyperknife2",
     image: "/product02.png",
-    overview: "Not yet",
-    features: [
-      "-",
-      "-",
-      "-",
-      "-"
-    ],
-    specs: [
-      ["-", "-"],
-      ["-", "-"],
-      ["-", "-"],
-      ["-", "-"]
-    ],
-    applications: [
-      "-",
-      "-",
-      "-"
-    ]
+    overview: "제품 상세 정보는 고객지원으로 문의해 주세요.",
   },
-
-  product03: {
-    type: "Commercial Product",
-    num: "PRODUCT 03",
-    title: "Not yet",
-    sub: "Not yet",
-    image: "/product03.png",
-    overview: "Not yet",
-    features: [
-      "-",
-      "-",
-      "-",
-      "-"
-    ],
-    specs: [
-      ["-", "-"],
-      ["-", "-"],
-      ["-", "-"],
-      ["-", "-"]
-    ],
-    applications: [
-      "-",
-      "-",
-      "-"
-    ]
-  }
 };
 
 export const pcbBoards = {
   board01: {
     type: "Embedded Boards & Platforms",
     num: "BOARD 01",
-    title: "Cooling Mono RF Board",
-    sub: "6.78 MHz High-Precision RF Control Platform",
+    title: "Cooling Mono RF Platform",
+    sub: "6.78 MHz High-Power RF Output, Real-Time Sensing & Protection",
     tagline: "의료·뷰티 RF 시스템을 위한 고정밀 제어 및 파워 플랫폼",
     image: "/board01.png",
+    cardDescription: "6.78 MHz RF 출력 제어와 실시간 계측·보호 기능을 통합한 고정밀 RF 플랫폼입니다.",
+    features: [
+      "6.78 MHz 정밀 RF 주파수 생성 및 최대 200 Watt 출력",
+      "16-bit DAC 기반 RF 출력 레벨 제어",
+      "RF 전류·전압·위상·REQM 실시간 계측",
+      "다중 안전 모니터링 및 외부 장치 연동"
+    ],
+    // 실제 파일을 public 폴더에 넣고 src에 "/파일명.mp4" 또는 "/파일명.jpg"를 입력합니다.
+    // kind: "video" (동영상), "image" (사진). src가 비어 있으면 첨부 공간이 표시됩니다.
+    media: [
+      {
+        kind: "video",
+        src: "",
+        title: "200 Watt RF 출력 측정",
+        description: "200 Watt RF 출력 및 측정 파형을 확인하는 사진 또는 동영상",
+      },
+      {
+        kind: "video",
+        src: "",
+        title: "RF 출력 시 센싱 파라미터 표시",
+        description: "RF 전류·전압·위상 등 센싱 파라미터 표시를 확인하는 사진 또는 동영상",
+      }
+    ],
 
     overview:
-      "32-bit ARM Cortex-M4 MCU와 FPGA의 듀얼 프로세싱 아키텍처를 기반으로, 정밀 RF 출력 제어·실시간 계측·다중 안전 모니터링 기능을 하나의 6-Layer PCB에 통합한 RF 제어 보드입니다.",
+      "32-bit ARM Cortex-M4 MCU와 FPGA의 듀얼 프로세싱 아키텍처를 기반으로, 정밀 RF 출력 제어·실시간 계측·다중 안전 모니터링 기능을 하나의 6-Layer PCB에 통합한 RF 제어 플랫폼입니다.",
 
     generalInfo: [
       ["PCB Structure", "6-Layer PCB"],
@@ -167,13 +127,30 @@ export const pcbBoards = {
   board02: {
     type: "Embedded Boards & Platforms",
     num: "BOARD 02",
-    title: "Dynamic Bipolar RF Board",
-    sub: "Quad-Channel Bipolar RF Generator Platform",
+    title: "Dynamic Bipolar RF Platform",
+    sub: "4-Channel Independent Bipolar RF Output & 1 / 2 MHz Frequency Selection",
     tagline: "4채널 독립 출력을 지원하는 피부의료용 Bipolar RF 플랫폼",
     image: "/board02.png",
+    cardDescription: "4개의 독립 RF 출력 채널을 기반으로 채널당 최대 50 W의 Bipolar RF 출력을 지원하며, 각 채널에서 1 MHz와 2 MHz 주파수를 선택할 수 있도록 설계된 멀티채널 RF 플랫폼입니다.",
+    features: [
+      "4채널 독립 Bipolar RF 출력",
+      "채널당 최대 50 W 출력",
+      "채널별 1 MHz / 2 MHz 선택",
+      "실시간 전류 모니터링"
+    ],
+    // 실제 파일을 public 폴더에 넣고 src에 "/파일명.mp4" 또는 "/파일명.jpg"를 입력합니다.
+    // kind: "video" (동영상), "image" (사진). src가 비어 있으면 첨부 공간이 표시됩니다.
+    media: [
+      {
+        kind: "video",
+        src: "",
+        title: "다채널 RF 출력 측정",
+        description: "4채널 독립 Bipolar RF 출력 및 측정 파형을 확인하는 사진 또는 동영상",
+      }
+    ],
 
     overview:
-      "4개의 독립 RF 출력 채널을 기반으로 각 채널당 최대 50 W의 Bipolar RF 출력을 지원하며, 채널별로 1 MHz와 2 MHz 주파수를 선택할 수 있도록 설계된 멀티채널 RF Generator Board입니다.",
+      "4개의 독립 RF 출력 채널을 기반으로 각 채널당 최대 50 W의 Bipolar RF 출력을 지원하며, 채널별로 1 MHz와 2 MHz 주파수를 선택할 수 있도록 설계된 멀티채널 RF 플랫폼입니다.",
 
     generalInfo: [
       ["Board Type", "Quad-Channel Bipolar RF Generator"],
@@ -304,14 +281,31 @@ export const pcbBoards = {
   board03: {
     type: "Embedded Boards & Platforms",
     num: "BOARD 03",
-    title: "HKC Board",
-    sub: "Multi-Frequency Mono / Bipolar RF Platform",
+    title: "Multi-Frequency Mono/Bipolar RF Platform",
+    sub: "1 / 1.5 / 2 MHz Multi-Frequency Mono & Bipolar RF Control",
     tagline:
       "1 MHz, 1.5 MHz, 2 MHz를 지원하는 Mono / Bipolar RF 통합 제어 보드",
     image: "/board03.png",
+    cardDescription: "1 MHz, 1.5 MHz, 2 MHz 주파수를 지원하며 Monopolar 및 Bipolar 핸드피스를 모두 연결할 수 있도록 설계된 RF 플랫폼입니다.",
+    features: [
+      "1 MHz / 1.5 MHz / 2 MHz 지원",
+      "Monopolar 및 Bipolar 출력",
+      "RF 출력 전류 모니터링",
+      "RS232 / UART 통신"
+    ],
+    // 실제 파일을 public 폴더에 넣고 src에 "/파일명.mp4" 또는 "/파일명.jpg"를 입력합니다.
+    // kind: "video" (동영상), "image" (사진). src가 비어 있으면 첨부 공간이 표시됩니다.
+    media: [
+      {
+        kind: "video",
+        src: "",
+        title: "Mono / Bipolar RF 동작",
+        description: "Mono 및 Bipolar RF 출력 동작을 확인하는 사진 또는 동영상",
+      }
+    ],
 
     overview:
-      "STM32F405 기반 메인 제어 구조와 다중 주파수 RF 생성 회로를 기반으로, Monopolar 및 Bipolar 핸드피스를 모두 지원하도록 설계된 RF Generator Board입니다. 1 MHz, 1.5 MHz, 2 MHz 주파수 선택, RF 출력 제어, 전류 모니터링, 통신 및 전원 관리를 하나의 플랫폼에 통합했습니다.",
+      "STM32F405 기반 메인 제어 구조와 다중 주파수 RF 생성 회로를 기반으로, Monopolar 및 Bipolar 핸드피스를 모두 지원하도록 설계된 RF 플랫폼입니다. 1 MHz, 1.5 MHz, 2 MHz 주파수 선택, RF 출력 제어, 전류 모니터링, 통신 및 전원 관리를 하나의 플랫폼에 통합했습니다.",
 
     generalInfo: [
       ["Board Type", "Mono / Bipolar RF Generator Board"],
@@ -480,6 +474,21 @@ export const pcbBoards = {
     title: "nRF5340 BLE & Multi-Sensor Platform",
     sub: "Compact BLE Communication, 4-Wavelength Hemoglobin Sensing, Temperature & Motion Detection",
     image: "/board04.png",
+    cardDescription: "nRF5340 기반 소형 폼팩터에 BLE 통신과 4파장 헤모글로빈 측정, 온도·움직임 감지를 통합한 B2B 회로 설계·펌웨어 개발 사례입니다.",
+    media: [
+      {
+        kind: "video",
+        src: "/board04ble.mp4",
+        title: "BLE 무선 통신 동작 시연",
+        description: "nRF5340 기반 BLE 연결 및 무선 데이터 송수신 동작 시연",
+      },
+      {
+        kind: "video",
+        src: "/board04measurement.mp4",
+        title: "4파장 센싱 및 LCD 표시 동작 시연",
+        description: "광학 센싱 반응과 측정 상태·결과가 제품 LCD에 표시되는 동작 시연",
+      },
+    ],
     overview:
       "소형 디바이스 환경에서 무선 통신과 다중 생체·환경 센싱을 안정적으로 동작시키기 위해 설계한 nRF5340 기반 임베디드 플랫폼입니다. 한정된 공간 내 고밀도 회로·PCB 설계부터 센서 제어, 실시간 신호 처리, BLE 무선 연동 및 LCD 상태 표시 펌웨어까지 B2B 맞춤형 개발 역량을 보여주기 위한 레퍼런스입니다.",
     features: [
@@ -498,58 +507,6 @@ export const pcbBoards = {
       "소형 무선 센싱 디바이스",
       "다중 센서 통합 임베디드 시스템",
       "B2B 맞춤형 회로·펌웨어 개발"
-    ]
-  },
-
-  board05: {
-    type: "Embedded Boards & Platforms",
-    num: "BOARD 05",
-    title: "Not yet",
-    sub: "Not yet",
-    image: "/board05.png",
-    overview: "Not yet",
-    features: [
-      "-",
-      "-",
-      "-",
-      "-"
-    ],
-    specs: [
-      ["-", "-"],
-      ["-", "-"],
-      ["-", "-"],
-      ["-", "-"]
-    ],
-    applications: [
-      "-",
-      "-",
-      "-"
-    ]
-  },
-
-  board06: {
-    type: "Embedded Boards & Platforms",
-    num: "BOARD 06",
-    title: "Not yet",
-    sub: "Not yet",
-    image: "/board06.png",
-    overview: "Not yet",
-    features: [
-      "-",
-      "-",
-      "-",
-      "-"
-    ],
-    specs: [
-      ["-", "-"],
-      ["-", "-"],
-      ["-", "-"],
-      ["-", "-"]
-    ],
-    applications: [
-      "-",
-      "-",
-      "-"
     ]
   }
 };
